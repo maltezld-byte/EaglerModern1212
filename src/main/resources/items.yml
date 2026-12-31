@@ -1,0 +1,17 @@
+# Objetos disponibles en la primera version
+items:
+  espada:
+    material: DIAMOND_SWORD
+    name: "&bEspada del Vacio"
+    lore:
+      - "&7Arma especial de EaglerModern"
+  martillo:
+    material: IRON_AXE
+    name: "&6Martillo del Guardian"
+    lore:
+      - "&7Arma pesada para la arena"
+  arco:
+    material: BOW
+    name: "&dArco Estelar"
+    lore:
+      - "&7Arco especial"
