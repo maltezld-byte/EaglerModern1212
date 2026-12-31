@@ -1,0 +1,25 @@
+name: Build Bosses
+on:
+  push:
+    paths:
+      - 'Bosses/**'
+      - '.github/workflows/build-bosses.yml'
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '8'
+          cache: maven
+      - name: Build plugin
+        run: mvn -B -f Bosses/pom.xml clean package
+      - name: Upload plugin JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bosses
+          path: Bosses/target/Bosses.jar
+          if-no-files-found: error
