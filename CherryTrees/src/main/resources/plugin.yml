@@ -1,0 +1,14 @@
+name: CherryTrees
+version: 1.0.0
+main: com.maltezld.cherrytrees.CherryTrees
+author: maltezld-byte
+description: Arboles decorativos de cerezo para Paper 1.12.2 y Eaglercraft
+commands:
+  cherry:
+    description: Crea arboles de cerezo decorativos
+    usage: /cherry <create|grove|help>
+permissions:
+  cherr ytrees.create:
+    default: op
+  cherr ytrees.grove:
+    default: op
