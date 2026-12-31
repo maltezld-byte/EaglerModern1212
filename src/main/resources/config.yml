@@ -1,0 +1,12 @@
+# EaglerModern1212 - compatible con Paper/Spigot 1.12.2 y Java 8
+language: es
+messages:
+  prefix: "&8[&bEaglerModern&8] "
+  enabled: "&aPlugin activado correctamente."
+  reloaded: "&aConfiguracion recargada."
+  no-permission: "&cNo tienes permiso."
+  help: "&bUsa /em1212 reload para recargar la configuracion."
+features:
+  custom-items: true
+  creatures: true
+  arena: true
