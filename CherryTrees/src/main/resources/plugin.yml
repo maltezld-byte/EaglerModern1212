@@ -8,7 +8,7 @@ commands:
     description: Crea arboles de cerezo decorativos
     usage: /cherry <create|grove|help>
 permissions:
-  cherr ytrees.create:
+  cherrytrees.create:
     default: op
-  cherr ytrees.grove:
+  cherrytrees.grove:
     default: op
