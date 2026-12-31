@@ -1,0 +1,16 @@
+name: Modern1212
+version: 1.0.0
+main: com.maltezld.modern1212.Modern1212
+author: maltezld
+description: Objetos y habilidades inspirados en Minecraft 1.21.2 para Paper 1.12.2 y EaglercraftX
+commands:
+  modern:
+    description: Menu y objetos Modern 1.21.2
+    usage: /modern
+permissions:
+  modern1212.use:
+    description: Usar objetos Modern1212
+    default: true
+  modern1212.admin:
+    description: Entregar objetos Modern1212
+    default: op
