@@ -1,0 +1,14 @@
+name: EyeLaser
+version: 1.0.0
+main: com.maltezld.eyelaser.EyeLaser
+author: maltezld-byte
+description: Shoot laser beams from your eyes on Paper 1.12.2.
+commands:
+  laser:
+    description: Shoots a laser beam from your eyes.
+    usage: /laser fire
+    permission: eyelaser.use
+permissions:
+  eyelaser.use:
+    description: Allows using eye lasers.
+    default: true
