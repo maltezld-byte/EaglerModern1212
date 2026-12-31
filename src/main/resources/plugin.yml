@@ -1,0 +1,13 @@
+name: EaglerModern1212
+version: 1.0.0
+main: com.maltezld.eaglermodern1212.EaglerModern1212
+author: maltezld-byte
+description: Contenido inspirado en Minecraft 1.21.2 para servidores 1.12.2.
+commands:
+  em1212:
+    description: Comando principal de EaglerModern1212
+    usage: /em1212
+permissions:
+  eaglermodern.admin:
+    description: Permite administrar EaglerModern1212
+    default: op
