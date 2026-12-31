@@ -1,10 +1,20 @@
-# Criaturas recreadas usando entidades existentes en Minecraft 1.12.2
+# Criaturas y jefes implementados con entidades disponibles en Minecraft 1.12.2
 creatures:
   guardian:
     entity: IRON_GOLEM
     name: "&bGuardian Ancestral"
     health: 100
+    boss: true
   bruto:
     entity: ZOMBIE
     name: "&cBruto de la Arena"
     health: 40
+    boss: false
+  caballero:
+    entity: WITHER_SKELETON
+    name: "&5Caballero Oscuro"
+    health: 80
+    boss: true
+boss-rewards:
+  experience-extra: 100
+  diamonds: 5
