@@ -1,0 +1,10 @@
+# Criaturas recreadas usando entidades existentes en Minecraft 1.12.2
+creatures:
+  guardian:
+    entity: IRON_GOLEM
+    name: "&bGuardian Ancestral"
+    health: 100
+  bruto:
+    entity: ZOMBIE
+    name: "&cBruto de la Arena"
+    health: 40
