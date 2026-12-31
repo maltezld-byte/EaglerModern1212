@@ -34,7 +34,7 @@ public class Modern1212 extends JavaPlugin implements Listener {
     private List<ItemStack> items() {
         List<ItemStack> list = new ArrayList<ItemStack>();
         list.add(item(Material.IRON_AXE, "Mazo", "Golpea desde el aire para causar daño extra.", 1));
-        list.add(item(Material.SNOWBALL, "Carga de viento", "Lanzala para empujar entidades.", 16));
+        list.add(item(Material.SNOW_BALL, "Carga de viento", "Lanzala para empujar entidades.", 16));
         list.add(item(Material.BLAZE_ROD, "Vara de brisa", "Objeto inspirado en la brisa.", 1));
         list.add(item(Material.TRIPWIRE_HOOK, "Llave de prueba", "Llave decorativa de las camaras.", 1));
         list.add(item(Material.DIAMOND_HELMET, "Casco de netherita", "Proteccion moderna simulada.", 1));
@@ -44,7 +44,7 @@ public class Modern1212 extends JavaPlugin implements Listener {
         list.add(item(Material.DIAMOND_SWORD, "Espada de netherita", "Arma moderna simulada.", 1));
         list.add(item(Material.DIAMOND_PICKAXE, "Pico de netherita", "Herramienta moderna simulada.", 1));
         list.add(item(Material.DIAMOND_AXE, "Hacha de netherita", "Herramienta moderna simulada.", 1));
-        list.add(item(Material.DIAMOND_SHOVEL, "Pala de netherita", "Herramienta moderna simulada.", 1));
+        list.add(item(Material.DIAMOND_SPADE, "Pala de netherita", "Herramienta moderna simulada.", 1));
         list.add(item(Material.DIAMOND_HOE, "Azada de netherita", "Herramienta moderna simulada.", 1));
         list.add(item(Material.WOOL, "Cerezo - hojas", "Bloque decorativo rosa.", 32));
         list.add(item(Material.LOG_2, "Madera de cerezo", "Tronco decorativo.", 32));
@@ -109,9 +109,9 @@ public class Modern1212 extends JavaPlugin implements Listener {
         } else if (sub.equals("mace")) {
             give(player, item(Material.IRON_AXE, "Mazo", "Salta y golpea para causar daño extra.", 1));
         } else if (sub.equals("wind")) {
-            give(player, item(Material.SNOWBALL, "Carga de viento", "Lanzala para empujar entidades.", 16));
+            give(player, item(Material.SNOW_BALL, "Carga de viento", "Lanzala para empujar entidades.", 16));
         } else if (sub.equals("netherite")) {
-            Material[] mats = {Material.DIAMOND_HELMET, Material.DIAMOND_CHESTPLATE, Material.DIAMOND_LEGGINGS, Material.DIAMOND_BOOTS, Material.DIAMOND_SWORD, Material.DIAMOND_PICKAXE, Material.DIAMOND_AXE, Material.DIAMOND_SHOVEL, Material.DIAMOND_HOE};
+            Material[] mats = {Material.DIAMOND_HELMET, Material.DIAMOND_CHESTPLATE, Material.DIAMOND_LEGGINGS, Material.DIAMOND_BOOTS, Material.DIAMOND_SWORD, Material.DIAMOND_PICKAXE, Material.DIAMOND_AXE, Material.DIAMOND_SPADE, Material.DIAMOND_HOE};
             String[] names = {"Casco de netherita","Pechera de netherita","Pantalones de netherita","Botas de netherita","Espada de netherita","Pico de netherita","Hacha de netherita","Pala de netherita","Azada de netherita"};
             for (int i=0;i<mats.length;i++) give(player, named(new ItemStack(mats[i]), names[i]));
         } else if (sub.equals("blocks")) {
@@ -135,7 +135,7 @@ public class Modern1212 extends JavaPlugin implements Listener {
         String name = ChatColor.stripColor(hand.getItemMeta().getDisplayName());
         Player player = event.getPlayer();
         if (name.equalsIgnoreCase("Carga de viento")) {
-            if (hand.getType() != Material.SNOWBALL) return;
+            if (hand.getType() != Material.SNOW_BALL) return;
             Snowball ball = player.launchProjectile(Snowball.class);
             ball.setVelocity(player.getLocation().getDirection().multiply(1.7));
             ball.setCustomName("MODERN_WIND");
