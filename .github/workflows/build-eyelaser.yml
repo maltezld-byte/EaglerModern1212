@@ -1,0 +1,26 @@
+name: Build EyeLaser
+on:
+  push:
+    paths:
+      - 'EyeLaser/**'
+      - '.github/workflows/build-eyelaser.yml'
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '8'
+          cache: maven
+      - name: Build plugin
+        working-directory: EyeLaser
+        run: mvn -B clean package
+      - name: Upload plugin JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: EyeLaser
+          path: EyeLaser/target/EyeLaser.jar
+          if-no-files-found: error
