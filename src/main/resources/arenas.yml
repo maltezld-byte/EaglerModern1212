@@ -1,0 +1,6 @@
+# El punto de entrada se guarda en config.yml con /em1212 arena setspawn
+arena:
+  enabled: true
+  pvp: true
+  rewards:
+    enabled: false
