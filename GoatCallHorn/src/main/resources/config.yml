@@ -1,0 +1,4 @@
+# Tiempo entre usos, en segundos
+cooldown-seconds: 15
+# Distancia a la que se anuncia la llamada a otros jugadores
+sound-radius: 48.0
