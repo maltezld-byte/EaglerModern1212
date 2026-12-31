@@ -1,0 +1,16 @@
+name: GoatCallHorn
+version: 1.0.0
+main: com.maltezld.goatcallhorn.GoatCallHorn
+author: maltezld-byte
+description: Cuerno Call Horn inspirado en Minecraft 1.21.2 para Paper/Spigot 1.12.2 y Eaglercraft.
+commands:
+  callhorn:
+    description: Obtener y administrar el cuerno Call Horn
+    usage: /callhorn give
+permissions:
+  goatcallhorn.give:
+    description: Permite obtener el cuerno
+    default: op
+  goatcallhorn.use:
+    description: Permite utilizar el cuerno
+    default: true
