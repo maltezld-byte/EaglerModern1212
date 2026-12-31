@@ -1,0 +1,6 @@
+# Radio maximo para generar el bosquecillo
+grove-radius: 12
+# Cantidad maxima de arboles por comando
+max-grove-trees: 12
+# Si esta activado, el plugin solo coloca bloques en espacios de aire
+only-air: true
