@@ -1,0 +1,14 @@
+name: NetheriteSet
+version: 1.0.0
+main: com.maltezld.netheriteset.NetheriteSet
+author: maltezld-byte
+description: Netherite-style armor and tools for Paper 1.12.2 and Eaglercraft.
+commands:
+  netherite:
+    description: Gives the complete Netherite-style set.
+    usage: /netherite give
+    permission: netheriteset.give
+permissions:
+  netheriteset.give:
+    description: Allows receiving the Netherite-style set.
+    default: op
