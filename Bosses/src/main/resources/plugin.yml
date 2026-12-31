@@ -1,0 +1,13 @@
+name: Bosses
+version: 1.0.0
+main: com.maltezld.bosses.Bosses
+author: maltezld
+description: Jefes personalizados con mas de 100 puntos de vida para Eaglercraft 1.12.2
+commands:
+  bosses:
+    description: Administrar los jefes
+    usage: /bosses help
+permissions:
+  bosses.use:
+    description: Permite invocar jefes
+    default: op
