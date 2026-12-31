@@ -1,0 +1,25 @@
+name: Build Modern1212
+on:
+  push:
+    paths:
+      - 'Modern1212/**'
+      - '.github/workflows/build-modern1212.yml'
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '8'
+          cache: maven
+      - name: Build plugin
+        run: mvn --batch-mode -f Modern1212/pom.xml clean package
+      - name: Upload plugin JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: Modern1212
+          path: Modern1212/target/Modern1212.jar
+          if-no-files-found: error
